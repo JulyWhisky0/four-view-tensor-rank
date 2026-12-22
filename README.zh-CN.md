@@ -18,13 +18,20 @@
 ## 核心结论速览
 
 考虑四视图一致性张量
-$$Y_d = \sum_{a,b,c,j \in [d]} e_{bcj} \otimes e_{acj} \otimes e_{abj} \otimes e_{abc}$$
+
+```math
+Y_d = \sum_{a,b,c,j \in [d]} e_{bcj} \otimes e_{acj} \otimes e_{abj} \otimes e_{abc}
+```
 以及横向环 $H_d = (d^2, d, d^2, d)$、纵向环 $V_d = (d, d^2, d, d^2)$ 构成的资源包 $S_d = H_d \oplus V_d$。尽管 $S_d$ 通过了全部七种单一二分切割的展平秩预算检查：
 
 1. **单次严格边界分割秩（论文 I，定理 2）**：对任意非空有限简单二分图 $G$ 与 $q \ge 2$，在任意域（含特征 $2$）上均有 $\underline{\rho}(T_G) > q|G|$。从而无筛选 $Y_d$ 即便允许 Zariski 极限也至少需要 $d + 1$ 路（$d = 34$ 时至少 $35$ 路）。
 2. **欧氏与 CAT(0) 全谱精确比较（论文 I，定理 3–4）**：
-   $$\sup_{\Phi_{\mathrm{Euclidean}}} \frac{\Phi(Y_d)}{\Phi(S_d)} = \max\left\{\frac{d^{\sqrt{2}-1}}{2}, \frac{d^2}{d^2+1}\right\}, \qquad \sup_{\Phi_{\mathrm{ordinary}}} \frac{\Phi(Y_d)}{\Phi(S_d)} \le \max\left\{\frac{d^{6\sqrt{2}-8}}{2}, \frac{d^2}{d^2+1}\right\}.$$
-   当 $d \ge 5$ 时正方形布点在任意欧氏维数中全局最优；当 $d \in \{2, 3, 4\}$ 时两对顶点重合的退化布点更强。
+
+   ```math
+   \sup_{\Phi_{\mathrm{Euclidean}}} \frac{\Phi(Y_d)}{\Phi(S_d)} = \max\left\{\frac{d^{\sqrt{2}-1}}{2},\; \frac{d^2}{d^2+1}\right\}, \qquad \sup_{\Phi_{\mathrm{ordinary}}} \frac{\Phi(Y_d)}{\Phi(S_d)} \le \max\left\{\frac{d^{6\sqrt{2}-8}}{2},\; \frac{d^2}{d^2+1}\right\}.
+   ```
+
+   当 $d \ge 5$ 时正方形布点在任意欧氏维数中全局最优；当 $d \in \lbrace 2, 3, 4 \rbrace$ 时两对顶点重合的退化布点更强。
 3. **单次与多份联合编码的精确分离（论文 I，定理 5）**：
    - $d = 4$ 时，单份 $S_4$ 连极限逼近都无法生成 $Y_4$，但对充分大的 $n$ 存在精确联合转换 $S_4^{\otimes n} \succeq Y_4^{\otimes n}$（依赖 OpenAI [1]）；
    - $d = 34$ 时，$1$ 包或 $2$ 包在任何正整数幂下均不可行，$3$ 包对充分大的幂精确可行（尽管单次 $34$ 路仍不够）。

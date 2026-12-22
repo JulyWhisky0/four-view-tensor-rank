@@ -18,13 +18,20 @@ This repository contains two companion mathematical preprints (in both English a
 ## Key Results at a Glance
 
 Consider the four-view consistency tensor
-$$Y_d = \sum_{a,b,c,j \in [d]} e_{bcj} \otimes e_{acj} \otimes e_{abj} \otimes e_{abc}$$
+
+```math
+Y_d = \sum_{a,b,c,j \in [d]} e_{bcj} \otimes e_{acj} \otimes e_{abj} \otimes e_{abc}
+```
 and asymmetric four-edge tensor-ring branches $H_d = (d^2, d, d^2, d)$ and $V_d = (d, d^2, d, d^2)$, with one resource package $S_d = H_d \oplus V_d$. Although $S_d$ passes all seven individual bipartition flattening-rank checks for $Y_d$:
 
 1. **Strict single-copy border partition rank (Paper I, Thm. 2):** For any nonempty finite simple bipartite graph $G$ and $q \ge 2$, the two-cut border partition rank of the block tensor $T_G$ satisfies $\underline{\rho}(T_G) > q|G|$ over every field (including characteristic $2$). Hence unfiltered $Y_d$ requires at least $d + 1$ branches even in the Zariski closure ($\ge 35$ branches for $d = 34$).
 2. **Exact Euclidean & CAT(0) spectral bounds (Paper I, Thms. 3–4):**
-   $$\sup_{\Phi_{\mathrm{Euclidean}}} \frac{\Phi(Y_d)}{\Phi(S_d)} = \max\left\{\frac{d^{\sqrt{2}-1}}{2}, \frac{d^2}{d^2+1}\right\}, \qquad \sup_{\Phi_{\mathrm{ordinary}}} \frac{\Phi(Y_d)}{\Phi(S_d)} \le \max\left\{\frac{d^{6\sqrt{2}-8}}{2}, \frac{d^2}{d^2+1}\right\}.$$
-   The unit square is optimal in arbitrary Euclidean dimension for $d \ge 5$, whereas two coinciding pairs dominate for $d \in \{2, 3, 4\}$.
+
+   ```math
+   \sup_{\Phi_{\mathrm{Euclidean}}} \frac{\Phi(Y_d)}{\Phi(S_d)} = \max\left\{\frac{d^{\sqrt{2}-1}}{2},\; \frac{d^2}{d^2+1}\right\}, \qquad \sup_{\Phi_{\mathrm{ordinary}}} \frac{\Phi(Y_d)}{\Phi(S_d)} \le \max\left\{\frac{d^{6\sqrt{2}-8}}{2},\; \frac{d^2}{d^2+1}\right\}.
+   ```
+
+   The unit square is optimal in arbitrary Euclidean dimension for $d \ge 5$, whereas two coinciding pairs dominate for $d \in \lbrace 2, 3, 4 \rbrace$.
 3. **Single-copy vs. asymptotic joint conversion separation (Paper I, Thm. 5):**
    - At $d = 4$: $S_4 \not\succeq Y_4$ even by border degeneration, yet $S_4^{\otimes n} \succeq Y_4^{\otimes n}$ holds **exactly** for all sufficiently large $n$ (conditional on OpenAI [1]).
    - At $d = 34$: $1$ or $2$ packages fail at every tensor power, whereas $3$ packages succeed for all sufficiently large powers (despite $34$ branches failing at $n = 1$).
