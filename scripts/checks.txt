@@ -1,0 +1,17 @@
+PASS thresholds d=2,3,4,5,6,34; rate witnesses h=600,1500; arithmetic 21 -> 23.
+PASS full binary support, shifts, 7 cuts, nonnegative construction.
+PASS single block over F2, exact restricted rank 4 histogram {3: 48, 4: 2925, 5: 17941, 6: 29790, 7: 13536, 8: 1296}
+PASS field 101 same X/Z labels True False nullity 8
+PASS field 101 same X/Z labels False True nullity 8
+PASS field 101 same X/Z labels False False nullity 8
+PASS field 101 same X/Z labels True True nullity 27
+PASS field 16 same X/Z labels True False nullity 8
+PASS field 16 same X/Z labels False True nullity 8
+PASS field 16 same X/Z labels False False nullity 8
+PASS field 16 same X/Z labels True True nullity 27
+PASS tracks.csv: N = 1333922 two-branch errors >= 1255314
+PASS generic Hadamard determinant primitive and irreducible, block size 2
+PASS generic Hadamard determinant primitive and irreducible, block size 3
+PASS two-point CAT inequality -> diagonal bound: exact square identities
+PASS derivative and endpoint identities
+PASS square completion and 66196 Ferrers diagrams

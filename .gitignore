@@ -1,0 +1,19 @@
+# Lean / Lake build artifacts
+.lake/
+.work/
+*.olean
+*.ilean
+*.trace
+*.export
+*.export.gz
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.zip
+*.bz2

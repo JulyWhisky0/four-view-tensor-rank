@@ -1,0 +1,554 @@
+'ATG.term_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.contract_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.target_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.exact_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Separates.weight_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.step_slice' depends on axioms: [propext, Quot.sound]
+'ATG.filter_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.isolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.good_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.good_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.saturated_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.push_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.generic_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.generic_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.generic_detect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sum_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.output_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.fiber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.deficit_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.hamming_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.term_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.step_realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.block_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RingData.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.network_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ring_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.apply_target' depends on axioms: [propext, Quot.sound]
+'ATG.Mask.apply_network' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.masked_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.perm_H' depends on axioms: [propext, Quot.sound]
+'ATG.perm_V' depends on axioms: [propext, Quot.sound]
+'ATG.saturation_forces_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.strict_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.strict_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.at_label' depends on axioms: [propext, Quot.sound]
+'ATG.off_label' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.rect_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.support_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RingData.term_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonneg_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonneg_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.aligned_unique' does not depend on any axioms
+'ATG.target_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.route_nonneg' depends on axioms: [propext, Quot.sound]
+'ATG.route_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.route_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.decompose_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.packing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonnegative_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonnegative_full_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.witness_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.witness_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.witness_vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.border_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cross_self' does not depend on any axioms
+'ATG.cross_identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.point_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cross_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.off_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.term_cross' depends on axioms: [propext, Quot.sound]
+'ATG.reading_target' depends on axioms: [propext, Quot.sound]
+'ATG.target_off' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sum_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.coords_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.count_nocancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.TermsNonneg.noCancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonneg_terms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.count_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.closed_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.closed_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.border_passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.border_hamming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.kernel_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sign_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sign_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sum_sliceEnergy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.compress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.signed_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.partial_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.contract_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.slice_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.border_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ring_frobenius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.label_point' does not depend on any axioms
+'ATG.attenuate_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.attenuate_else' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cross_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.score_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.score_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cost_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.score_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.clip_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.energy_queries' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cost_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.threshold_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.threshold_ring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.choose_largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.trim_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.trim_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.trim_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.trim_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.exists_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.optimal_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.diagGap_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.diagGap_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.diagGap_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.split_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cutoff_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.pair_rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.grid_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.score_eq_iff_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Exclusive.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.sq_sum_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.attenuate_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.exclusive_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.budget_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Top.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.in_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.block_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.mass_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.mass_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.mass_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.hits_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.deletion_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.no_extras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.hit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.mistake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.extra_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.surcharge_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.error_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.penalty_super' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.surcharge_bounds' depends on axioms: [propext, Quot.sound]
+'ATG.surcharge_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.hit_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.cross_oriented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RingData.opposite_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.RingData.flip_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.no_reverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.one_per_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.address_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.erase_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.weight_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.trim_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.trim_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.tight_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.boost_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.target_boost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.interpolate_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.inflated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.energy_le_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.relocate_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.energy_labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.relocation_losses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.exists_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.constant_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Cutoff.unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.crossed_pairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.collision_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.hamming_stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.hamming_optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.winners_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.winner_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.trim_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.winner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.rectangle_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.unit_trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.mix_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.line_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.slot_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.active_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.unit_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.mix_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.mix_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.valid_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.masked_energy_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.nonwinner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.exists_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.tile_inj' depends on axioms: [propext]
+'ATG.Blend.slim_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.writer_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.reader_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.thin_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.thin_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.panel_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.thin_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.valid_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.mix_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.mix_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.plain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.plain_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.plain_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.panel_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.directed_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.directed_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.panel_curve_in' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Blend.panel_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.ring34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.binary34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.errors34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.noTwoAtFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.nonnegative34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.masked_nonnegative34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.mem_cylinder' depends on axioms: [propext, Quot.sound]
+'ATG.Survey.mem_prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.unique_prepend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.count_from_lists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.small_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.translate_det' depends on axioms: [propext, Quot.sound]
+'ATG.Survey.failed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.labelsA0' depends on axioms: [propext]
+'ATG.Survey.labelsA1' depends on axioms: [propext]
+'ATG.Survey.labelsA2' depends on axioms: [propext]
+'ATG.Survey.nodupA' depends on axioms: [propext]
+'ATG.Survey.labelsB0' depends on axioms: [propext]
+'ATG.Survey.labelsB1' depends on axioms: [propext]
+'ATG.Survey.labelsB2' depends on axioms: [propext]
+'ATG.Survey.nodupB' depends on axioms: [propext]
+'ATG.Survey.labelsC0' depends on axioms: [propext]
+'ATG.Survey.labelsC1' depends on axioms: [propext]
+'ATG.Survey.labelsC2' depends on axioms: [propext]
+'ATG.Survey.nodupC' depends on axioms: [propext]
+'ATG.Survey.labelsD0' depends on axioms: [propext]
+'ATG.Survey.labelsD1' depends on axioms: [propext]
+'ATG.Survey.labelsD2' depends on axioms: [propext]
+'ATG.Survey.nodupD' depends on axioms: [propext]
+'ATG.Survey.checkA' depends on axioms: [propext]
+'ATG.Survey.checkB' depends on axioms: [propext]
+'ATG.Survey.checkC' depends on axioms: [propext]
+'ATG.Survey.checkD' depends on axioms: [propext]
+'ATG.Survey.excluded_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.list_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_border_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_border_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.nonneg_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.nonneg_attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.nonneg_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_winner_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_winner_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_winner_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.tiles_clear' depends on axioms: [propext, Quot.sound]
+'ATG.Survey.tile_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.tag_inj' depends on axioms: [propext, Quot.sound]
+'ATG.Survey.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.panel_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.extra_live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.extra_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.two_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.standard_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.joint_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.energy_minimum_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.separation_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.first_two_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.vertical_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.diag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.atom_grid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.patch_channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.route_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.slots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.Profile.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.allocate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Patch.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Tight.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.realize_levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.level_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.penalty_step' depends on axioms: [propext]
+'ATG.penalty_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.penalty_sum_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.penalty_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.penalty_sum_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.balanced_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.concentrated_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.level_extremes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.worst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.all_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.worst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.vertical_nonneg' depends on axioms: [propext, Quot.sound]
+'ATG.vertical_slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.vertical_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.prescribed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.fixedWinners_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.directedAt_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Mask.directed_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.hv_order' depends on axioms: [propext]
+'ATG.Survey.package_winners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.package_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.package_curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.package_first_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.standard_package' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ATG.Survey.large_package_all_hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+ATG.strict_ring {I K : Type} [Field K] [DecidableEq I] [Fintype I] [Nontrivial I] [AddCommGroup I] {L M : Type}
+  [Fintype L] [Fintype M] (r : M → ATG.RingData I L K) (h : (ATG.target fun x x_1 x_2 x_3 => 1) = ATG.network r) :
+  Fintype.card I + 1 ≤ Fintype.card M
+ATG.border_ring {I K : Type} [Field K] [Fintype I] [AddCommGroup I] [DecidableEq I] {L M : Type} [Fintype M] [Fintype L]
+  (h : ATG.InZeroClosure (fun Y => ∃ r, ATG.network r = Y) (ATG.target fun x x_1 x_2 x_3 => 1)) :
+  Fintype.card I ≤ Fintype.card M
+ATG.border_hamming {I K : Type} [Field K] {Y : ATG.Tensor I K} {R : ℕ} [Fintype I] [AddCommGroup I] [DecidableEq I]
+  [DecidableEq K] (m : ATG.Mask I) (h : ATG.BorderBudget R Y) : ATG.deficit m.weight R ≤ (m.badQueries Y).card
+ATG.border_frobenius {K I : Type} [RCLike K] [Fintype I] [AddCommGroup I] [DecidableEq I] [DecidableEq K]
+  {Y : ATG.Tensor I K} {R : ℕ} (m : ATG.Mask I) (h : ATG.BorderBudget R Y) : ↑(ATG.deficit m.weight R) ≤ m.errorEnergy Y
+ATG.nonnegative_iff {I K M : Type} [Fintype I] [DecidableEq I] [Field K] [DecidableEq K] [Fintype M] [LinearOrder K]
+  [IsStrictOrderedRing K] (w : I → I → I → I → K) (hw : ∀ (p : ATG.Lab I), 0 ≤ ATG.labelWeight w p) :
+  (∃ r, (∀ (i : M), (r i).Nonneg) ∧ ATG.target w = ATG.network r) ↔
+    ATG.countLabels w ≤ Fintype.card M * Fintype.card I ^ 2
+ATG.optimal_nonnegative {I : Type} [Fintype I] [DecidableEq I] (M : Type) [Fintype M] (w : I → I → I → I → ℝ)
+  (hw : ∀ (p : ATG.Lab I), 0 ≤ ATG.labelWeight w p) :
+  ∃ S τ,
+    ATG.Top w (Fintype.card M * Fintype.card I ^ 2) S τ ∧
+      ATG.clipped w τ = ↑(Fintype.card M * Fintype.card I ^ 2) * τ ^ 2 + ATG.tailLoss w S ∧
+        ∃ r,
+          (∀ (i : M), (r i).Nonneg ∧ (r i).horizontal = true) ∧
+            ATG.target (ATG.trim w S) = ATG.network r ∧
+              (ATG.errors (ATG.target w) (ATG.network r)).card =
+                  ATG.countLabels w - Fintype.card M * Fintype.card I ^ 2 ∧
+                ATG.energy (ATG.target w - ATG.network r) = ATG.tailLoss w S ∧
+                  ∀ (L : Type) [inst : Fintype L] (r' : M → ATG.RingData I L ℝ),
+                    (∀ (i : M), (r' i).Nonneg) →
+                      (ATG.errors (ATG.target w) (ATG.network r)).card ≤
+                          (ATG.errors (ATG.target w) (ATG.network r')).card ∧
+                        ATG.energy (ATG.target w - ATG.network r) ≤ ATG.energy (ATG.target w - ATG.network r')
+ATG.Mask.lower {I L M : Type} [Fintype I] [DecidableEq I] [Fintype L] [Fintype M] (m : ATG.Mask I)
+  (r : M → ATG.RingData I L ℝ) (hr : ∀ (i : M), (r i).Nonneg) :
+  ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2 ≤ (m.mistakes r).card ∧
+    ↑(ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2) ≤ m.errorEnergy (ATG.network r)
+ATG.Mask.attain {I : Type} [Fintype I] [DecidableEq I] (m : ATG.Mask I) (M : Type) [Fintype M] :
+  ∃ r,
+    (∀ (i : M), (r i).Nonneg ∧ (r i).horizontal = true) ∧
+      (m.mistakes r).card = ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2 ∧
+        m.errorEnergy (ATG.network r) = ↑(ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2)
+ATG.Survey.count (K : Type) [Field K] [DecidableEq K] : ATG.countLabels ATG.Survey.mask.weight = 1333922
+ATG.Survey.two_errors {K L : Type} [Field K] [DecidableEq K] [Fintype L] (r : Fin 2 → ATG.RingData (ZMod 34) L K) :
+  1255314 ≤ (ATG.Survey.mask.mistakes r).card
+ATG.Survey.two_energy {K L : Type} [RCLike K] [DecidableEq K] [Fintype L] (r : Fin 2 → ATG.RingData (ZMod 34) L K) :
+  1255314 ≤ ATG.Survey.mask.errorEnergy (ATG.network r)
+ATG.Survey.nonneg_lower {L : Type} [Fintype L] (r : Fin 2 → ATG.RingData (ZMod 34) L ℝ)
+  (hr : ∀ (i : Fin 2), (r i).Nonneg) :
+  1331610 ≤ (ATG.Survey.mask.mistakes r).card ∧ 1331610 ≤ ATG.Survey.mask.errorEnergy (ATG.network r)
+ATG.Survey.nonneg_attain :
+  ∃ r,
+    (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = true) ∧
+      (ATG.Survey.mask.mistakes r).card = 1331610 ∧ ATG.Survey.mask.errorEnergy (ATG.network r) = 1331610
+ATG.Survey.nonneg_exact (M : Type) [Fintype M] :
+  (∃ r, (∀ (i : M), (r i).Nonneg) ∧ ATG.target ATG.Survey.mask.weight = ATG.network r) ↔ 1154 ≤ Fintype.card M
+ATG.Cutoff.constant_iff {I M : Type} [Fintype I] [DecidableEq I] [Fintype M] {w : I → I → I → I → ℝ}
+  {S : Finset (ATG.Lab I)} {a b : ℝ} {p q : ATG.Lab I} (h : ATG.Cutoff w (Fintype.card M * Fintype.card I ^ 2) S a b)
+  (hp : p ∈ S) (hq : q ∉ S) (ha : ATG.labelWeight w p = a) (hb : ATG.labelWeight w q = b) (c : ℝ) :
+  (∀ (L : Type) [inst : Fintype L] (r : M → ATG.RingData I L ℝ),
+      (∀ (i : M), (r i).Nonneg) →
+        c * ATG.energy (ATG.target (ATG.trim w S) - ATG.network r) ≤
+          ATG.energy (ATG.target w - ATG.network r) - ATG.tailLoss w S) ↔
+    c ≤ 1 - b / a
+ATG.Cutoff.unique_iff {I M : Type} [Fintype I] [DecidableEq I] [Fintype M] {w : I → I → I → I → ℝ}
+  {S : Finset (ATG.Lab I)} {a b : ℝ} {p q : ATG.Lab I} (h : ATG.Cutoff w (Fintype.card M * Fintype.card I ^ 2) S a b)
+  (hp : p ∈ S) (hq : q ∉ S) (ha : ATG.labelWeight w p = a) (hb : ATG.labelWeight w q = b) :
+  (∀ (L : Type) [inst : Fintype L] (r : M → ATG.RingData I L ℝ),
+      (∀ (i : M), (r i).Nonneg) →
+        ATG.energy (ATG.target w - ATG.network r) = ATG.tailLoss w S → ATG.network r = ATG.target (ATG.trim w S)) ↔
+    b < a
+ATG.collision_bound {I J K : Type} [Fintype I] [DecidableEq I] [Fintype J] [Field K] [DecidableEq K]
+  (w : I → I → I → I → K) (u : J → ATG.Term I K) (hn : ATG.NoCancel u) :
+  2 * ((ATG.hits w (ATG.output u)).card - Fintype.card J) ≤ (ATG.extras w (ATG.output u)).card
+ATG.hamming_optimal_iff {I J K : Type} [Fintype I] [DecidableEq I] [Fintype J] [Field K] [DecidableEq K]
+  (w : I → I → I → I → K) (u : J → ATG.Term I K) (hn : ATG.NoCancel u) :
+  (ATG.errors (ATG.target w) (ATG.output u)).card = ATG.countLabels w - Fintype.card J ↔
+    ∃ S ⊆ ATG.liveSet w, S.card = min (Fintype.card J) (ATG.countLabels w) ∧ ATG.output u = ATG.target (ATG.trim w S)
+ATG.Mask.winner_count {I : Type} [Fintype I] [DecidableEq I] (m : ATG.Mask I) (M : Type) [Fintype M] :
+  (m.winners M).ncard = (ATG.countLabels m.weight).choose (m.kept M)
+ATG.Survey.two_winner_count : (ATG.Survey.mask.winners (Fin 2)).ncard = Nat.choose 1333922 2312
+ATG.Survey.two_curve (L : Type) [Fintype L] (hL : 35 ≤ Fintype.card L) (x : ℝ) (hx : 0 < x) (hx' : x < 1) :
+  ∃ r,
+    (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = true) ∧
+      ATG.reading (ATG.Survey.areaMask.apply (ATG.network r)) (0, 0, 0, 0) = x ∧
+        ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.areaMask.mistakes r).card = 1331613
+ATG.Survey.standard_curve (x : ℝ) (hx : 0 < x) (hx' : x < 1) :
+  ∃ r,
+    (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = true) ∧
+      ATG.reading (ATG.Survey.mask.apply (ATG.network r)) (0, 0, 0, 0) = x ∧
+        ATG.Survey.mask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.mask.mistakes r).card = 1331613
+ATG.split_gap {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] (w : I → I → I → I → ℝ) (τ : ℝ)
+  (u : J → ATG.Term I ℝ) :
+  ↑(Fintype.card J) * τ ^ 2 + ATG.energy (ATG.target w - ATG.output u) - ATG.clipped w τ =
+    ∑ p, ATG.diagGap (ATG.labelWeight w p) (ATG.reading (ATG.output u) p) τ + ATG.budgetGap (ATG.testAt w τ) τ u
+ATG.score_eq_iff_grid {I : Type} [DecidableEq I] [Fintype I] (t : ATG.Term I ℝ)
+  (h : ∀ (x : ATG.Query I), 0 ≤ ATG.coords t.eval x) (s : ATG.Lab I → ℝ) (hs : ∀ (p : ATG.Lab I), 0 ≤ s p ∧ s p ≤ 1) :
+  ATG.score s t.eval ^ 2 = ATG.cost s t.eval ↔ ATG.Grid s t
+ATG.Top.equality_iff {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} {S : Finset (ATG.Lab I)} (h : ATG.Top w (Fintype.card J) S τ)
+  (hw : ∀ (p : ATG.Lab I), 0 ≤ ATG.labelWeight w p) (ht : 0 < τ) (hu : ATG.TermsNonneg u) :
+  ATG.energy (ATG.target w - ATG.output u) = ATG.tailLoss w S ↔ ATG.Tight w τ u
+ATG.Tight.single {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} (h : ATG.Tight w τ u) (i : J) {p : ATG.Lab I} (hp : p ∈ ATG.blockLabels (u i))
+  (hc : (ATG.blockLabels (u i)).card = 1) : ATG.reading (ATG.output u) p = ATG.labelWeight w p
+ATG.Tight.split {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} (h : ATG.Tight w τ u) (i : J) {p : ATG.Lab I} (hp : p ∈ ATG.blockLabels (u i))
+  (hc : 1 < (ATG.blockLabels (u i)).card) :
+  ATG.labelWeight w p = τ ∧ 0 < ATG.reading (ATG.output u) p ∧ ATG.reading (ATG.output u) p < τ
+ATG.Tight.patch {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} (h : ATG.Tight w τ u) (i : J) (hc : 1 < (ATG.blockLabels (u i)).card) :
+  ∑ p ∈ ATG.blockLabels (u i), ATG.reading (ATG.output u) p = τ ∧
+    ∀ p ∈ ATG.blockLabels (u i),
+      ∀ q ∈ ATG.blockLabels (u i),
+        ATG.coords (ATG.output u) (ATG.cross (u i).isH p q) =
+          √(ATG.reading (ATG.output u) p * ATG.reading (ATG.output u) q)
+ATG.Tight.error_count {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} (h : ATG.Tight w τ u) :
+  (ATG.errors (ATG.target w) (ATG.output u)).card + Fintype.card J =
+    ATG.countLabels w + ∑ i, ATG.surcharge (ATG.blockLabels (u i)).card
+ATG.Tight.hit_bounds {I J : Type} [Fintype I] [DecidableEq I] [Fintype J] {w : I → I → I → I → ℝ} {τ : ℝ}
+  {u : J → ATG.Term I ℝ} (h : ATG.Tight w τ u) :
+  Fintype.card J ≤ (ATG.hits w (ATG.output u)).card ∧
+    (ATG.hits w (ATG.output u)).card ≤ ATG.countLabels w ∧
+      3 * ((ATG.hits w (ATG.output u)).card - Fintype.card J) ≤
+          (ATG.errors (ATG.target w) (ATG.output u)).card - (ATG.countLabels w - Fintype.card J) ∧
+        (ATG.errors (ATG.target w) (ATG.output u)).card - (ATG.countLabels w - Fintype.card J) ≤
+          ATG.penalty ((ATG.hits w (ATG.output u)).card - Fintype.card J)
+ATG.Tight.address_bound {I L M : Type} [Fintype I] [Fintype L] [Fintype M] [DecidableEq I] {w : I → I → I → I → ℝ}
+  {τ : ℝ} {r : M → ATG.RingData I L ℝ} (h : ATG.Tight w τ (ATG.terms r)) (hr : ∀ (m : M), (r m).Nonneg) :
+  (ATG.hits w (ATG.output (ATG.terms r))).card ≤ Fintype.card M * Fintype.card L ^ 2
+ATG.Mask.capacity {I L M : Type} [Fintype I] [DecidableEq I] [Fintype L] [Fintype M] {r : M → ATG.RingData I L ℝ}
+  [Nonempty M] (m : ATG.Mask I) (hr : ∀ (i : M), (r i).Nonneg)
+  (hn : Fintype.card M * Fintype.card I ^ 2 ≤ ATG.countLabels m.weight)
+  (hf : m.errorEnergy (ATG.network r) = ↑(ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2)) :
+  Fintype.card I ≤ Fintype.card L ∧
+    ((m.mistakes r).card = ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2 ∨
+      Fintype.card I < Fintype.card L ∧
+        ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2 + 3 ≤ (m.mistakes r).card)
+ATG.Survey.joint_minimum_iff (L : Type) [Fintype L] :
+  (∃ r,
+      (∀ (i : Fin 2), (r i).Nonneg) ∧
+        (ATG.Survey.areaMask.mistakes r).card = 1331610 ∧ ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610) ↔
+    34 ≤ Fintype.card L
+ATG.Survey.separation_iff (L : Type) [Fintype L] :
+  (∃ r,
+      (∀ (i : Fin 2), (r i).Nonneg) ∧
+        ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.areaMask.mistakes r).card ≠ 1331610) ↔
+    35 ≤ Fintype.card L
+ATG.Survey.first_two_levels (L : Type) [Fintype L] (e : ℕ) (he : e ≤ 1331613) :
+  (∃ r,
+      (∀ (i : Fin 2), (r i).Nonneg) ∧
+        ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.areaMask.mistakes r).card = e) ↔
+    34 ≤ Fintype.card L ∧ e = 1331610 ∨ 35 ≤ Fintype.card L ∧ e = 1331613
+ATG.Mask.realize_levels {I M : Type} [Fintype I] [DecidableEq I] [Fintype M] (m : ATG.Mask I) (o : M → Bool)
+  (t : ATG.Blend.Slots M I → ℕ) (ht : Fintype.card M * Fintype.card I ^ 2 + ∑ i, t i ≤ ATG.countLabels m.weight) :
+  ∃ r,
+    (∀ (i : M), (r i).Nonneg ∧ (r i).horizontal = o i) ∧
+      m.errorEnergy (ATG.network r) = ↑(ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2) ∧
+        (ATG.hits m.weight (m.apply (ATG.network r))).card = Fintype.card M * Fintype.card I ^ 2 + ∑ i, t i ∧
+          (m.mistakes r).card + Fintype.card M * Fintype.card I ^ 2 = ATG.countLabels m.weight + ∑ i, ATG.penalty (t i)
+ATG.Mask.level_iff {I : Type} [Fintype I] [DecidableEq I] (m : ATG.Mask I) (M : Type) [Fintype M]
+  (hn : Fintype.card M * Fintype.card I ^ 2 ≤ ATG.countLabels m.weight) (k e : ℕ) :
+  (∃ L x r,
+      (∀ (i : M), (r i).Nonneg) ∧
+        m.errorEnergy (ATG.network r) = ↑(ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2) ∧
+          (ATG.hits m.weight (m.apply (ATG.network r))).card = k ∧ (m.mistakes r).card = e) ↔
+    k ≤ ATG.countLabels m.weight ∧
+      ∃ t,
+        k = Fintype.card M * Fintype.card I ^ 2 + ∑ i, t i ∧
+          e + Fintype.card M * Fintype.card I ^ 2 = ATG.countLabels m.weight + ∑ i, ATG.penalty (t i)
+ATG.Mask.level_extremes {I : Type} [Fintype I] [DecidableEq I] [Nonempty I] (m : ATG.Mask I) (M : Type) [Fintype M]
+  [Nonempty M] (k : ℕ) (hk : Fintype.card M * Fintype.card I ^ 2 ≤ k) (hn : k ≤ ATG.countLabels m.weight) :
+  have R := Fintype.card M * Fintype.card I ^ 2;
+  have N := ATG.countLabels m.weight;
+  IsLeast (m.levelsAt M k) (N - R + ATG.balanced R (k - R)) ∧ IsGreatest (m.levelsAt M k) (N - R + ATG.penalty (k - R))
+ATG.Mask.worst {I : Type} [Fintype I] [DecidableEq I] [Nonempty I] (m : ATG.Mask I) (M : Type) [Fintype M] [Nonempty M]
+  (hn : Fintype.card M * Fintype.card I ^ 2 < ATG.countLabels m.weight) :
+  IsGreatest (m.energyLevels M) ((ATG.countLabels m.weight - Fintype.card M * Fintype.card I ^ 2 + 1) ^ 2)
+ATG.Survey.levels (k e : ℕ) :
+  e ∈ ATG.Survey.areaMask.levelsAt (Fin 2) k ↔
+    k ≤ 1333922 ∧ ∃ t, k = 2312 + ∑ i, t i ∧ e + 2312 = 1333922 + ∑ i, ATG.penalty (t i)
+ATG.Survey.all_hits :
+  IsLeast (ATG.Survey.areaMask.levelsAt (Fin 2) 1333922) 769614242 ∧
+    IsGreatest (ATG.Survey.areaMask.levelsAt (Fin 2) 1333922) 1773187855321
+ATG.Survey.worst : IsGreatest (ATG.Survey.areaMask.energyLevels (Fin 2)) 1773187855321
+ATG.prescribed_iff {I K M : Type} [DecidableEq I] [Field K] [Fintype I] [Fintype M] [DecidableEq K] [LinearOrder K]
+  [IsStrictOrderedRing K] (o : M → Bool) (w : I → I → I → I → K) (hw : ∀ (p : ATG.Lab I), 0 ≤ ATG.labelWeight w p) :
+  (∃ r, (∀ (i : M), (r i).Nonneg ∧ (r i).horizontal = o i) ∧ ATG.target w = ATG.network r) ↔
+    ATG.countLabels w ≤ Fintype.card M * Fintype.card I ^ 2
+ATG.Mask.fixedWinners_eq {I M : Type} [DecidableEq I] [Fintype I] [Fintype M] (m : ATG.Mask I) (o : M → Bool) :
+  m.fixedWinners o = m.winners M
+ATG.Mask.directedAt_eq {I M : Type} [Fintype I] [DecidableEq I] [Fintype M] (m : ATG.Mask I) (o : M → Bool)
+  (hn : Fintype.card M * Fintype.card I ^ 2 ≤ ATG.countLabels m.weight) (k : ℕ) : m.directedAt o k = m.levelsAt M k
+ATG.Survey.hv_order : ATG.Survey.hv 0 = true ∧ ATG.Survey.hv 1 = false
+ATG.Survey.package_winners : (ATG.Survey.areaMask.fixedWinners ATG.Survey.hv).ncard = Nat.choose 1333922 2312
+ATG.Survey.package_joint (L : Type) [Fintype L] :
+  (∃ r,
+      (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = ATG.Survey.hv i) ∧
+        (ATG.Survey.areaMask.mistakes r).card = 1331610 ∧ ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610) ↔
+    34 ≤ Fintype.card L
+ATG.Survey.package_curve (L : Type) [Fintype L] (hl : 35 ≤ Fintype.card L) (x : ℝ) (hx : 0 < x) (hx' : x < 1) :
+  ∃ r,
+    (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = ATG.Survey.hv i) ∧
+      ATG.reading (ATG.Survey.areaMask.apply (ATG.network r)) (0, 0, 0, 0) = x ∧
+        ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.areaMask.mistakes r).card = 1331613
+ATG.Survey.package_first_two (L : Type) [Fintype L] (e : ℕ) (he : e ≤ 1331613) :
+  (∃ r,
+      (∀ (i : Fin 2), (r i).Nonneg ∧ (r i).horizontal = ATG.Survey.hv i) ∧
+        ATG.Survey.areaMask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.areaMask.mistakes r).card = e) ↔
+    34 ≤ Fintype.card L ∧ e = 1331610 ∨ 35 ≤ Fintype.card L ∧ e = 1331613
+ATG.Survey.standard_package (x : ℝ) (hx : 0 < x) (hx' : x < 1) :
+  ∃ r,
+    (∀ (i : Fin 2), (r i).Nonneg) ∧
+      (r 0).horizontal = true ∧
+        (r 1).horizontal = false ∧
+          ATG.reading (ATG.Survey.mask.apply (ATG.network r)) (0, 0, 0, 0) = x ∧
+            ATG.Survey.mask.errorEnergy (ATG.network r) = 1331610 ∧ (ATG.Survey.mask.mistakes r).card = 1331613
+ATG.Survey.large_package_all_hits :
+  IsLeast (ATG.Survey.areaMask.directedAt ATG.Survey.hv 1333922) 769614242 ∧
+    IsGreatest (ATG.Survey.areaMask.directedAt ATG.Survey.hv 1333922) 1773187855321

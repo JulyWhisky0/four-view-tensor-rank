@@ -1,0 +1,22 @@
+> python audit_bal.py
+BAL OK | 211876 quartets | (9, 12, 14, 15) | 408 observations matched as exact rationals
+BAL SHA256 1ccb15701a92a8ad909d30860a0108cd3f2d7916c1ecf2851e59a6198b9de6b0
+
+> python make_survey.py
+CSV OK  |  408 observations  |  136 tracks  |  all integers
+Failed local triples [15, 10, 30, 17] | multiplicities {1: 2381, 2: 32, 3: 1}
+Excluded 2414 | retained 1333922 | nonnegative optimum 1331610
+Hamming winners | choose(1333922,2312) has 7385 decimal digits
+
+> python audit_examples.py
+Six weighted labels | best sample loss 5 | moved loss 21 | ratio 1/2
+Small H | N=16 R=4 | 155 sorted profiles | Hamming levels [12, 15, 18, 19, 21, 22, 24, 25, 26, 28, 29, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 98, 99, 100, 101, 103, 106, 109, 110, 112, 113, 116, 123, 126, 129, 130, 145, 148, 169]
+Small V | N=16 R=4 | 155 sorted profiles | Hamming levels [12, 15, 18, 19, 21, 22, 24, 25, 26, 28, 29, 31, 32, 33, 34, 35, 36, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95, 98, 99, 100, 101, 103, 106, 109, 110, 112, 113, 116, 123, 126, 129, 130, 145, 148, 169]
+Small HV | N=16 R=8 | 67 sorted profiles | Hamming levels [8, 11, 14, 15, 17, 18, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 45, 46, 48, 49, 50, 51, 52, 54, 57, 58, 65, 68, 81]
+Small HV | N=10 R=8 | 4 sorted profiles | Hamming levels [2, 5, 8, 9]
+BAL H+V | L=34 | nonzero=2312 | hits=2312 | E=1331610 | F=1331610
+BAL H+V | L=35 | nonzero=2315 | hits=2313 | E=1331613 | F=1331610
+BAL H+V | L=1156 | nonzero=2315 | hits=2313 | E=1331613 | F=1331610
+All-hit endpoint arithmetic | 769614242 and 1773187855321 | unrestricted finite L
+PASS: rational examples and integer checks
+

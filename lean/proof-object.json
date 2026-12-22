@@ -1,0 +1,23 @@
+{
+  "export_bytes": 197111196,
+  "export_sha256": "7de75292ab472f1708e830cab1bb3ac67fecd17166841da1dc7ef983001e407a",
+  "audit_sha256": "d87e4fb030caf024ffbaa80f78974e0e5a411055ff40d8830a4c2346a717c1c0",
+  "contents": {
+    "lean": {
+      "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "version": "4.36.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "named_theorems": 336,
+    "ATG_theorem_entries_including_generated": 547,
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "gzip_bytes": 32494469,
+  "gzip_sha256": "b04abc7c84e0d8673d49990160c5d74b153b00eea72685e2a3e8f64bb8403974"
+}

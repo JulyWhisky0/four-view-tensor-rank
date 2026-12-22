@@ -1,0 +1,20 @@
+Uncompressed SHA256 7de75292ab472f1708e830cab1bb3ac67fecd17166841da1dc7ef983001e407a
+{
+  "lean": {
+    "githash": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+    "version": "4.36.0"
+  },
+  "format": {
+    "version": "3.1.0"
+  },
+  "named_theorems": 336,
+  "ATG_theorem_entries_including_generated": 547,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}
+leanchecker Lean default kernel accepts the solution
+leanchecker-paranoid Lean default kernel accepts the solution
+PASS: both Lean default-kernel replays, without project or Mathlib imports
